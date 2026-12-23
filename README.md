@@ -14,3 +14,11 @@
 - 来源：123 云盘下载文件（`DingTalk_v*-Release.*_WuleBa.com.exe`）。
 - 每个 Release 的说明中也附有对应文件的 SHA-256 校验值。
 - 安装包版权归钉钉（Alibaba / DingTalk）所有，此处仅作版本存档，供无法获取历史版本时使用。
+
+## 工具
+
+| 名称 | 路径 | 大小 | SHA-256 |
+| --- | --- | --- | --- |
+| 钉钉更新阻断工具 `DingTalk-Update-Block-Tool.zip` | [`tools/DingTalk-Update-Block-Tool.zip`](tools/DingTalk-Update-Block-Tool.zip) | 10,608 字节 | `4a73ae121add9eb84cdf4ef6d2ce21588f00f6942093df73bab20bc848d8d848` |
+
+ZIP 内含 `block-dingtalk-update.ps1`、`restore-dingtalk-update.ps1`、`run-block.cmd`、`run-restore.cmd` 与其自带 README。
